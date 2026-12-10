@@ -1,0 +1,11 @@
+--- a/configure
++++ b/configure
+@@ -289,7 +289,7 @@
+     uname=`(uname -s || echo unknown) 2>/dev/null`
+   fi
+   case "$uname" in
+-  Linux* | linux* | *-linux* | GNU | GNU/* | solaris* | Haiku)
++  Linux* | linux* | *-linux* | GNU | GNU/* | solaris* | *-solaris* | Haiku)
+         case "$mname" in
+         *sparc*)
+             LDFLAGS="${LDFLAGS} -Wl,--no-warn-rwx-segments" ;;
