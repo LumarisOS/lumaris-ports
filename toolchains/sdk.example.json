@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "sdkId": "lumaris-x86_64-local",
+  "abiRevision": "REPLACE_WITH_SDK_ABI_ID",
+  "buildSystem": "x86_64-linux",
+  "hostTriplet": "x86_64-unknown-solaris2.11",
+  "gccRevision": "faae32de50a68f251d7233889cfcee0a129e7576",
+  "gateRevision": "478432bc6ffb6e53c6cf827fefe887e539197106",
+  "sysroot": "sysroot",
+  "tools": {
+    "cc": "bin/x86_64-unknown-solaris2.11-gcc",
+    "cxx": "bin/x86_64-unknown-solaris2.11-g++",
+    "as": "bin/x86_64-unknown-solaris2.11-as",
+    "ld": "bin/x86_64-unknown-solaris2.11-ld",
+    "ar": "bin/x86_64-unknown-solaris2.11-ar",
+    "nm": "bin/x86_64-unknown-solaris2.11-nm",
+    "ranlib": "bin/x86_64-unknown-solaris2.11-ranlib",
+    "strip": "bin/x86_64-unknown-solaris2.11-strip"
+  },
+  "ipsArch": "i386",
+  "libDir": "/usr/lib/amd64",
+  "elf": { "machine": 62, "class": 64, "endian": "little", "interpreters": ["/lib/amd64/ld.so.1"] }
+}

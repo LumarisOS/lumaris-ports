@@ -1,0 +1,36 @@
+{
+  "nodes": {
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1796799557,
+        "narHash": "sha256-rrW2cA6jM5VYd2NOOsqf+MhcY+SbEPWKqzGN5HQ7pIY=",
+        "type": "tarball",
+        "url": "https://codeload.github.com/NixOS/nixpkgs/tar.gz/1a679097240bd2402722c2ee3340320ee9b770c5"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://codeload.github.com/NixOS/nixpkgs/tar.gz/1a679097240bd2402722c2ee3340320ee9b770c5"
+      }
+    },
+    "root": {
+      "inputs": {
+        "nixpkgs": "nixpkgs",
+        "sdk": "sdk"
+      }
+    },
+    "sdk": {
+      "flake": false,
+      "locked": {
+        "path": "./toolchains/unconfigured",
+        "type": "path"
+      },
+      "original": {
+        "path": "./toolchains/unconfigured",
+        "type": "path"
+      },
+      "parent": []
+    }
+  },
+  "root": "root",
+  "version": 7
+}
